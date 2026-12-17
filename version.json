@@ -1,15 +1,15 @@
 {
-  "version": "2.1.1",
+  "version": "2.1.2",
   "date": "2026-12-17",
   "notes": {
-    "zh": "- 修复 PS5 NOR（2MB 芯片）读出来全是 FF、无法写入的问题\n- 新增「NOR 读写」页：自动识别芯片，读完自动判断是 PS4 还是 PS5，可一键送到对应页面\n- 读取可选“读两遍比对”，并检查文件头、全 FF/全 00、位丢失\n- CH347 同时支持沁恒官方驱动和 WinUSB，和原厂软件可以共用驱动\n- 写入前检查文件大小必须和芯片容量一致",
-    "ja": "- PS5 NOR（2MBチップ）が全てFFで読まれ、書き込めない不具合を修正\n- 「NOR 読み書き」ページを追加：チップを自動認識し、読み取り後にPS4/PS5を自動判定、該当ページへワンクリックで送信\n- 「2回読んで照合」に対応、ヘッダー・全FF/全00・ビット欠落をチェック\n- CH347 は WCH 公式ドライバーと WinUSB の両方に対応、純正ソフトとドライバーを共用可能\n- 書き込み前にファイルサイズとチップ容量の一致を確認",
-    "en": "- Fixed PS5 NOR (2MB chip) reading as all FF and failing to write\n- New \"NOR Read/Write\" page: auto-detects the chip, tells PS4 from PS5 after reading, one click to open it in the matching page\n- Optional \"read twice & compare\", plus header / all-FF / all-00 / lost-bit checks\n- CH347 works with both the WCH official driver and WinUSB, so it can share the driver with the vendor software\n- Writing now requires the file size to match the chip capacity"
+    "zh": "- 修复自动更新时弹出「\\\\ 找不到网络路径」、更新装不上的问题\n- （包含 2.1.1 的全部内容：PS5 NOR 读写修复、「NOR 读写」页、官方驱动共用）",
+    "ja": "- 自動アップデート時に「\\\\ ネットワークパスが見つかりません」と表示され更新できない不具合を修正\n- （2.1.1 の内容をすべて含みます：PS5 NOR 読み書き修正、「NOR 読み書き」ページ、公式ドライバー共用）",
+    "en": "- Fixed auto-update failing with \"\\\\ The network path was not found\"\n- (Includes everything in 2.1.1: PS5 NOR read/write fix, \"NOR Read/Write\" page, shared official driver)"
   },
   "urls": [
-    "https://github.com/zhiren01/ps-repair-tool/releases/download/v2.1.1/PS_Repair_Tool_Setup_2.1.1.exe"
+    "https://github.com/zhiren01/ps-repair-tool/releases/download/v2.1.2/PS_Repair_Tool_Setup_2.1.2.exe"
   ],
-  "size": 60451875,
-  "sha256": "7d4be78043a940644263c06fa9c4a6ae24299ee9f61b35ca4d14bf9c1f6fa7cb",
+  "size": 60452219,
+  "sha256": "c7ee7a12ea002162d4762074eae5fd21debebf1e4727c48a78f26298ff8cb723",
   "mandatory": false
 }

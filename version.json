@@ -1,15 +1,15 @@
 {
-  "version": "2.1.0",
-  "date": "2026-11-28",
+  "version": "2.1.1",
+  "date": "2026-12-17",
   "notes": {
-    "zh": "- 界面改为红色主题\n- PS5 NOR 信息更完整：主板型号、固件版本、激活槽、EMC/USB PDC 版本及校验\n- 新增 EMC(南桥)/USB PDC 诊断与修复、NOR 分区提取/重建\n- 修正光驱版/数字版切换\n- 内置 PS5 官方主板维修手册（EDM-010 / EDM-020）\n- 错误码说明去掉重复行，网页链接改为本地案例库\n- 新增自动检查更新",
-    "ja": "- 画面をレッドテーマに変更\n- PS5 NOR情報を拡充：基板型番、FWバージョン、アクティブスロット、EMC/USB PDCバージョンと検証\n- EMC(サウスブリッジ)/USB PDC の診断・修復、NORパーティション抽出/再構築を追加\n- ディスク版/デジタル版の切替を修正\n- PS5公式基板サービスマニュアルを内蔵（EDM-010 / EDM-020）\n- エラーコード説明の重複行を削除、Webリンクをローカル事例集に変更\n- 自動アップデート確認を追加",
-    "en": "- New red theme\n- Richer PS5 NOR info: board model, firmware, active slot, EMC/USB PDC versions and checks\n- New EMC (southbridge) / USB PDC diagnose & repair, NOR partition extract/rebuild\n- Fixed Disc/Digital edition switching\n- Built-in official PS5 board service manuals (EDM-010 / EDM-020)\n- Removed duplicate lines in error code results; web links replaced by the local case library\n- Automatic update check"
+    "zh": "- 修复 PS5 NOR（2MB 芯片）读出来全是 FF、无法写入的问题\n- 新增「NOR 读写」页：自动识别芯片，读完自动判断是 PS4 还是 PS5，可一键送到对应页面\n- 读取可选“读两遍比对”，并检查文件头、全 FF/全 00、位丢失\n- CH347 同时支持沁恒官方驱动和 WinUSB，和原厂软件可以共用驱动\n- 写入前检查文件大小必须和芯片容量一致",
+    "ja": "- PS5 NOR（2MBチップ）が全てFFで読まれ、書き込めない不具合を修正\n- 「NOR 読み書き」ページを追加：チップを自動認識し、読み取り後にPS4/PS5を自動判定、該当ページへワンクリックで送信\n- 「2回読んで照合」に対応、ヘッダー・全FF/全00・ビット欠落をチェック\n- CH347 は WCH 公式ドライバーと WinUSB の両方に対応、純正ソフトとドライバーを共用可能\n- 書き込み前にファイルサイズとチップ容量の一致を確認",
+    "en": "- Fixed PS5 NOR (2MB chip) reading as all FF and failing to write\n- New \"NOR Read/Write\" page: auto-detects the chip, tells PS4 from PS5 after reading, one click to open it in the matching page\n- Optional \"read twice & compare\", plus header / all-FF / all-00 / lost-bit checks\n- CH347 works with both the WCH official driver and WinUSB, so it can share the driver with the vendor software\n- Writing now requires the file size to match the chip capacity"
   },
   "urls": [
-    "https://github.com/zhiren01/ps-repair-tool/releases/download/v2.1.0/PS_Repair_Tool_Setup_2.1.0.exe"
+    "https://github.com/zhiren01/ps-repair-tool/releases/download/v2.1.1/PS_Repair_Tool_Setup_2.1.1.exe"
   ],
-  "size": 64452386,
-  "sha256": "d22c333b73e74bfc8ea55bf168bce683bf77cb1049906b3a4c961df25cdee62f",
+  "size": 60451875,
+  "sha256": "7d4be78043a940644263c06fa9c4a6ae24299ee9f61b35ca4d14bf9c1f6fa7cb",
   "mandatory": false
 }

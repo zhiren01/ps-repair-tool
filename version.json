@@ -1,15 +1,15 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "date": "2026-12-30",
   "notes": {
-    "zh": "- 写芯片更安全：写前读 ID 3 次、检查写保护、整片读两遍对比并自动备份原片（我的文档\\PS维修工具\\芯片备份）\n- 只擦写有变化的区域，每块擦后查空、写后回读，最后整片校验并列出差异地址\n- 写入中断或断开会明确提示「芯片状态未知」；校验取消显示「未确认」；写入中不能关闭软件\n- 新增「芯片备份」管理和「操作记录」；读写进度显示阶段、速度和剩余时间\n- 新的写入流程尚未经过实机验证，请先用废片或已备份的芯片试",
-    "ja": "- チップ書き込みの安全性を強化：書き込み前に ID を 3 回読み、書き込み保護を確認、全体を 2 回読んで比較し元データを自動バックアップ（ドキュメント\\PS維修工具\\芯片備份）\n- 変更のある領域だけを消去・書き込み、ブロックごとに消去後の空き確認と書き込み後の読み戻し、最後に全体検証して相違アドレスを表示\n- 中断や切断時は「チップの状態は不明」と明示、検証の取り消しは「未確認」と表示、書き込み中はソフトを閉じられません\n- 「チップのバックアップ」管理と「操作記録」を追加、進捗に段階・速度・残り時間を表示\n- 新しい書き込み手順は実機未検証です。まず不要なチップかバックアップ済みのチップで試してください",
-    "en": "- Safer chip writing: chip ID read 3 times, write-protection check, whole chip read twice and compared, original backed up automatically (Documents\\PS维修工具\\芯片备份)\n- Only changed areas are erased and written; each block is blank-checked after erase and read back after writing; a final full verify lists differing addresses\n- Interruptions or disconnects clearly report \"chip state unknown\"; a cancelled verify shows \"unconfirmed\"; the tool cannot be closed while writing\n- New chip backup manager and operation log; progress shows phase, speed and time remaining\n- The new write flow has not been verified on real hardware yet; try it on a spare or backed-up chip first"
+    "zh": "- PS5 读错误码更可靠：NG、超时、数据无效、只读到一部分都会明确说明，只有确认第一个槽是空槽才显示「没有错误记录」\n- 回应校验和检查，处理回显、分包、粘包；没回应自动重读一次\n- 清除错误码：先读并自动保存日志 → 只发一次清除 → 重新读取确认，不再直接报成功\n- 错误码说明分为精确说明和通用说明（通用的默认折叠、仅供参考），每条标注来源和是否实机验证\n- 新增 UART 历史记录、维修前后对比、补充自己的错误码资料、导入错误码库\n- 串口终端新增暂停、HEX 显示、搜索、提取错误码、自动刷新串口；日志改存到「我的文档\\PS维修工具」",
+    "ja": "- PS5 エラーコード読み取りの信頼性向上：NG・タイムアウト・無効データ・一部のみ読み取りを明示し、最初のスロットが空と確認できた場合だけ「エラー記録なし」と表示\n- 応答のチェックサム確認、エコー・分割・結合受信に対応、応答がない場合は 1 回だけ再読み取り\n- エラーコード消去：先に読んでログを自動保存 → 消去は 1 回だけ送信 → 再読み取りで確認。いきなり成功とは表示しません\n- 説明を個別説明と汎用説明に分け（汎用は折りたたみ・参考のみ）、出典と実機検証の有無を表示\n- UART 履歴、修理前後の比較、独自のエラーコード資料の補足、エラーコード DB のインポートを追加\n- シリアルターミナルに一時停止・HEX 表示・検索・エラーコード抽出・ポート自動更新を追加。ログは「ドキュメント\\PS维修工具」に保存",
+    "en": "- More reliable PS5 error reading: NG, timeouts, invalid data and partial reads are stated clearly; \"no error records\" only when the first slot is confirmed empty\n- Reply checksums are checked; echo, split and merged packets handled; one automatic re-read when there is no reply\n- Clearing: read and save the log first → send clear once → re-read to confirm, instead of reporting success right away\n- Notes are split into exact and generic (generic collapsed, reference only), each with its source and whether it is hardware-verified\n- New UART history, before/after repair comparison, your own error code notes, and error database import\n- Serial terminal: pause, HEX view, search, error code extraction, auto port refresh; logs now saved under Documents\\PS维修工具"
   },
   "urls": [
-    "https://github.com/zhiren01/ps-repair-tool/releases/download/v2.2.0/PS_Repair_Tool_Setup_2.2.0.exe"
+    "https://github.com/zhiren01/ps-repair-tool/releases/download/v2.3.0/PS_Repair_Tool_Setup_2.3.0.exe"
   ],
-  "size": 60686589,
-  "sha256": "8332499a945e7001ce5fe7a8b838319589a3bc216c16115ecd424df1abf5a60a",
+  "size": 60746874,
+  "sha256": "b0f635c2483d81b7160e236dce764284c542338c2b220f6c3397c20f1ec4be0f",
   "mandatory": false
 }
